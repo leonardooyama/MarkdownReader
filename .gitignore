@@ -1,0 +1,38 @@
+# Diretórios de build e distribuição binária
+build/
+build-*/
+debug/
+release/
+x64/
+Win32/
+produto_final/
+produto_final_dbg/
+
+# Arquivos gerados pelo qmake e Make/nmake/jom
+Makefile
+Makefile.*
+object_script.*
+.qmake.stash
+*.pro.user
+*.pro.user.*
+
+# Arquivos gerados pelo moc, uic e rcc do Qt
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+
+# IDEs / Editores
+.vs/
+.vscode/
+*.VC.db
+*.sln
+*.vcxproj*
+CMakeLists.txt.user
+.qtcreator/
+
+# Documentos locais de rascunho e arquivos temporários de editores
+*.docx
+~$*
+~*.tmp

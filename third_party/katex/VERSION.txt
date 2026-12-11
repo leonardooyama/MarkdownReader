@@ -1,0 +1,4 @@
+KaTeX 0.19.1 (MIT) — https://katex.org
+Fonte: https://registry.npmjs.org/katex/-/katex-0.19.1.tgz (sha512 conferido em 2026-11-24)
+Só o necessário: katex.min.js, katex.min.css e as fontes .woff2.
+Embutido no executável via MarkdownReader/web.qrc (servido em mdreader://app/katex/).
